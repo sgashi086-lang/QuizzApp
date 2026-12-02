@@ -191,7 +191,7 @@ function showEndScreen() {
     document.getElementById('endScreen').style = '';
     document.getElementById('cardBody').style = 'display: none';
     document.getElementById('progressBar').style = 'display: none';
-    document.getElementById('quizCover').src = "./assets/img/EndScreen_Cover.jpg";
+    document.getElementById('quizCover').src = "./assets/img/EndScreen_cover.jpg";
     document.getElementById('amountOfQuestions').innerHTML = questions.length;
     document.getElementById('amountOfRightQuestions').innerHTML = rightQuestions;
 }
