@@ -1,0 +1,98 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.navbar {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.header {
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.progress {
+    width: 100% !important;
+}
+
+.progress-bar {
+    background-color: blue !important;
+}
+
+.quiz-card {
+    margin-top: 5px;
+    width: 30rem;
+}
+
+.quiz-card img {
+    height: 210px;
+}
+
+.bg-success {
+    background-color: #198754 !important;
+    color: white !important;
+}
+
+.bg-danger {
+    background-color: #dc3545 !important;
+    color: white !important;
+}
+
+.answerCard:hover {
+    cursor: pointer;
+    background-color: rgba(102, 205, 171, 0.194);
+}
+
+.question-footer {
+    padding-top: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid mediumslateblue;
+}
+
+.question-footer span {
+    width: 110px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.endCard {
+    text-align: center;
+}
+
+.card-body a {
+    margin-top: 10px;
+    justify-self: flex-end;
+    text-decoration: none;
+    color: mediumslatebluered !important;
+}
+
+.card-body a:hover {
+    color: rgba(0, 0, 255, 0.539);
+}
+
+.greenText {
+    font-weight: bold;
+    color: green !important;
+}

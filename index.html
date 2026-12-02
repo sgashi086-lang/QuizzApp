@@ -1,15 +1,71 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>QuizzApp</title>
+    <title>QuizApp</title>
+    <link rel="icon" type="img/jpg" href="./assets/icons/favIcon.png">
 
+    <!-- Bootstrap file -->
     <link rel="stylesheet" href="./style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
+        crossorigin="anonymous"></script>
 </head>
-<body>
-    
+
+<body onload="init()">
+    <h1></h1>
+
+    <nav class="navbar bg-1 fg-2">
+        <div class="container-fluid header">
+            <span class="navbar-brand mb-0 h1">QuizApp</span>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="card quiz-card">
+            <img id="quizCover" src="./assets/img/QuizApp_cover.jpg" class="card-img-top" alt="Quiz App Cover">
+
+            <div class="progress" role="progressbar">
+                <div class="progress-bar" id="progressBar" style="width: 25%">25%</div>
+            </div>
+
+            <div class="card-body endCard" id="endScreen" style="display: none;">
+                <h3>Gut gespielt!</h3>
+                <p>Du hast <b class="greenText" id="amountOfRightQuestions">xxx</b> von <b
+                        id="amountOfQuestions">xxx</b> Fragen <span class="greenText">richtig</span> beantwortet</p>
+                <a href="./index.html">nochmal</a>
+            </div>
+
+            <div class="card-body" id="cardBody">
+                <h5 class="card-title" id="questionText">Frage</h5>
+                <div class="card answerCard" onclick="answer('answer_1')">
+                    <div class="card-body" id="answer_1">Anwort</div>
+                </div>
+                <div class="card answerCard" onclick="answer('answer_2')">
+                    <div class="card-body" id="answer_2">Anwort</div>
+                </div>
+                <div class="card answerCard" onclick="answer('answer_3')">
+                    <div class="card-body" id="answer_3">Anwort</div>
+                </div>
+                <div class="card answerCard" onclick="answer('answer_4')">
+                    <div class="card-body" id="answer_4">Anwort</div>
+                </div>
+
+                <div class="question-footer">
+                    <span>
+                        <b id="arrayIdex">1</b>von<b id="arrayLength"></b> Fragen
+                    </span>
+                    <button class="btn-text theme-info" id="nextButton" onclick="nextQuestion()" disabled>weiter</button>
+                </div>
+            </div>
+        </div>
+    </div>
 
     <script src="./script.js"></script>
 </body>
+
 </html>
